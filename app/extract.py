@@ -53,7 +53,7 @@ def extract(text,mode="labeled",model=None):
         ("human","Invoice document:\n{text}")])
     llm=model or ChatOpenAI(model=os.getenv("LOCAL_MODEL","qwen2.5:7b"),
         base_url=os.getenv("LOCAL_LLM_URL","http://localhost:11434/v1"),api_key="local-only",
-        temperature=0,timeout=90,max_retries=0)
+        temperature=0,timeout=90,max_tokens=500,max_retries=0)
     # OpenAI-compatible JSON output; Pydantic validates the result. Compatible with local engines supporting JSON mode.
     return (prompt|llm.with_structured_output(Invoice,method="json_mode")).invoke({"text":text})
 

@@ -1,0 +1,14 @@
+{
+  "model": "Qwen2.5-1.5B-Instruct Q4_K_M",
+  "engine": "llama-cpp-python local server",
+  "invoice": {
+    "invoice_number": "NS-2026-001",
+    "vendor": "Northstar Stationery",
+    "invoice_date": "2026-06-20",
+    "currency": "INR",
+    "subtotal": "1250.0",
+    "tax": "225.0",
+    "total": "1475.0"
+  },
+  "validation_reasons": []
+}
