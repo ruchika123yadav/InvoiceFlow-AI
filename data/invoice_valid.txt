@@ -1,0 +1,8 @@
+NORTHSTAR STATIONERY — SYNTHETIC SAMPLE
+Vendor: Northstar Stationery
+Invoice Number: NS-2026-001
+Invoice Date: 2026-06-20
+Currency: INR
+Subtotal: 1250.00
+Tax: 225.00
+Total: 1475.00

@@ -1,0 +1,7 @@
+SUNRISE SYSTEMS — SYNTHETIC SAMPLE
+Seller: Sunrise Systems
+Invoice No: SS-71
+Date: 2026-06-01
+Currency: INR
+Subtotal: 1000.00
+Total Due: 1180.00

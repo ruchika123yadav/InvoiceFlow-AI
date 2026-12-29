@@ -1,0 +1,8 @@
+WESTBRIDGE OFFICE SUPPLIES — SYNTHETIC SAMPLE
+Supplier: Westbridge Office Supplies
+Invoice ID: WB-011
+Date: 2026-06-18
+Currency: USD
+Net Amount: 120.00
+VAT: 12.00
+Grand Total: 140.00
